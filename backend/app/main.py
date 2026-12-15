@@ -2,9 +2,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.api.routes import router
 app = FastAPI(
-    title="AgentFlow AI API",
-    description="Multi-Agent Workflow Automation Platform",
-    version="0.1.0",
+    title="SynapseFlow AI API",
+    description="AI-Powered Multi-Agent Workflow Automation Platform",
 )
 
 app.add_middleware(
@@ -19,8 +18,8 @@ app.include_router(router)
 @app.get("/")
 async def home():
     return {
-        "project": "AgentFlow AI",
-        "message": "Welcome to AgentFlow AI!",
+        "project": "SynapseFlow AI",
+        "message": "Welcome to SynapseFlow AI!",
         "status": "running",
     }
 

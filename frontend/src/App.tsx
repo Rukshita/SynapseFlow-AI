@@ -151,7 +151,7 @@ const reviewApproved =
         <div className="brand">
           <Bot size={26} />
           <span>
-            AgentFlow <strong>AI</strong>
+           SynapseFlow <strong>AI</strong>
           </span>
         </div>
 
@@ -167,7 +167,7 @@ const reviewApproved =
             <Sparkles size={18} />
             <p>Five intelligent agents. One connected workflow.</p>
           </div>
-          <small>AGENTFLOW AI · V1.0</small>
+          <small>SYNAPSEFLOW AI · V1.0</small>
         </div>
       </aside>
 
@@ -193,8 +193,8 @@ const reviewApproved =
               <p className="eyebrow">NEW WORKFLOW</p>
               <h2>What would you like your agents to accomplish?</h2>
               <p className="muted">
-                Describe a task. AgentFlow will turn it into a coordinated
-                workflow.
+               Describe a task. SynapseFlow will turn it into a coordinated
+workflow.
               </p>
             </div>
 
@@ -342,7 +342,7 @@ const reviewApproved =
         )}
 
         <footer>
-          AgentFlow AI · Intelligent workflows, connected.
+         SynapseFlow AI · Intelligent workflows, connected.
         </footer>
       </section>
     </main>
