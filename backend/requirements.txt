@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pydantic-settings
+langchain
+langchain-core
+langgraph
+langchain-huggingface
+huggingface-hub
+sentence-transformers
+faiss-cpu
+sqlalchemy
+python-multipart
+httpx
+pytest
